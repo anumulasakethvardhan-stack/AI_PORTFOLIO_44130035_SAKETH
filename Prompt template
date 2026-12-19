@@ -1,0 +1,12 @@
+Act as my software architect.
+My name: [Your name]. Skill level: [Beginner].
+Time available: [3 hours].
+I've attached my mini-project brief.
+
+Do these in order:
+1. Propose tech stack and architecture.
+2. Define data models, schema, and API endpoints.
+3. List third-party libraries and setup steps.
+4. Highlight scalability bottlenecks and how to avoid them.
+5. Provide a test and deployment strategy.
+6. Give a step-by-step implementation roadmap.
